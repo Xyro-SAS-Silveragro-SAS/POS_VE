@@ -6,6 +6,7 @@ import App from './App.jsx'
 import Login from './pages/global/login.jsx';
 import Home from './pages/ventaExterna/home.jsx';
 import ReloadPrompt from './components/ReloadPrompt.jsx';
+import AvisoAmbienteDemo from './components/global/AvisoAmbienteDemo.jsx';
 import Proceso from './pages/ventaExterna/Proceso.jsx';
 import { ConnectionProvider } from './context/ConnectionContext.jsx';
 import { AuthProvider } from './context/AuthContext.jsx';
@@ -39,6 +40,7 @@ createRoot(root).render(
                     </Routes>
                 </BrowserRouter>
                 <ReloadPrompt />
+                <AvisoAmbienteDemo />
             </AuthProvider>
         </TourContextProvider>
       </TourProvider>
